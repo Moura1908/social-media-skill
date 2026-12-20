@@ -2,6 +2,10 @@
 
 Planeje conteúdo para Instagram, prepare peças e investigue resultados com Claude Code ou Codex.
 
+[Instalar e usar](#instalação-e-uso-rápido) · [Explorar exemplos](#exemplos-práticos)
+
+Se você já instalou a skill, peça uma revisão de desempenho com métricas fictícias e compare a resposta com o [exemplo de auditoria](examples/auditoria-instagram.md).
+
 ## O que é e por que existe
 
 A skill ajuda a decidir o que publicar e como avaliar o resultado. Cada decisão liga a evidência disponível a uma interpretação, uma explicação alternativa e um próximo teste. O agente consulta apenas os módulos da tarefa e pode adaptar o conteúdo para TikTok, LinkedIn, YouTube Shorts e X.
